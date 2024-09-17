@@ -11,9 +11,9 @@ Discarded manuscripts:
 ![4cbaf5f642cb71669d6eea09ee25132d](https://github.com/user-attachments/assets/6436f840-79d7-4832-b8d4-c6b7251072c8)
 ![god gold](https://github.com/user-attachments/assets/641c3014-5c50-48c9-99b2-71a0175d58b3)
 
-description:A precious metal with a variety of unique characteristics.
+description : A precious metal with a variety of unique characteristics.
 
-details:It is said that gold is valuable on earth, hehehe.
+details : It is said that gold is valuable on earth, hehehe.
 
 # 
 
@@ -54,9 +54,9 @@ I haven't figured it out yet.///awa///
 
 Discarded manuscripts:no
 
-description:A precious metal with a variety of unique characteristics.
+description : A precious metal with a variety of unique characteristics.
 
-details:It is said that gold is valuable on earth, hehehe.
+details : It is said that gold is valuable on earth, hehehe.
 
 # 
 
@@ -93,13 +93,13 @@ I haven't figured it out yet.///awa///
 > ### Brass
 
 ![brass](https://github.com/user-attachments/assets/2967eefa-cc76-47af-b856-d050411557bc)
-**Zinc**
+**Brass**
 
 Discarded manuscripts:no
 
-description:A precious metal with a variety of unique characteristics.
+description : A precious metal with a variety of unique characteristics.
 
-details:It is said that gold is valuable on earth, hehehe.
+details : It is said that gold is valuable on earth, hehehe.
 
 # 
 
