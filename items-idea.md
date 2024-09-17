@@ -2,6 +2,8 @@ I have some ideas for items.
 
 I will make them public.
 
+You can feel free to use all of the following materials.
+
 Some diagrams may not load at first, so please be patient.
 ***
 
@@ -57,6 +59,8 @@ Copper Alloy[铜合金]
 ![Blueprint A](https://github.com/user-attachments/assets/a3fb531b-006d-4e0d-86be-a9c8d82bc249)
 ![Blueprint S](https://github.com/user-attachments/assets/6d633b79-771c-4ea0-a20e-ecb8d579d360)
 ![Blueprint R](https://github.com/user-attachments/assets/4bc30134-04b2-4faa-a510-627ef47b3e13)
+
+D/C/B/A/S/R
 
 # 
 
@@ -166,5 +170,17 @@ Violane[青辉石]
 
 ![f4bae8b05e00cc9d2ae3f949ba54e3d3](https://github.com/user-attachments/assets/b85cc988-fbc0-4325-b2d4-a2a75db5b251)
 Encryption master tape[加密母带]
+
+#
+
+14. **Unknown Item[未知物品]**
+
+![no0](https://github.com/user-attachments/assets/f052d434-d628-4b16-b991-eb7457c31298)
+Unknown Cylinder[未知圆柱]
+
+![27f11c1f19f74d46b4ab92c3f3dffeba](https://github.com/user-attachments/assets/f7adadcc-369e-4818-8249-8772d24dc718)
+Contraindications To Mixtures[禁忌混合物]
+
+
 
 #
