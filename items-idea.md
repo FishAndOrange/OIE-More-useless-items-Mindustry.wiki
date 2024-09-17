@@ -181,6 +181,15 @@ Unknown Cylinder[未知圆柱]
 ![27f11c1f19f74d46b4ab92c3f3dffeba](https://github.com/user-attachments/assets/f7adadcc-369e-4818-8249-8772d24dc718)
 Contraindications To Mixtures[禁忌混合物]
 
-
-
 #
+
+15. **Minimalist tower defense[极简塔防]**
+
+![be3917dc14f657d0bd9eb6935246d67e](https://github.com/user-attachments/assets/0d28a775-fc8e-4916-9611-9874cfb7ef6f)
+Drill Bit[钻头]
+
+![8bfbe3e544170c0e2995a75000ecbae0](https://github.com/user-attachments/assets/26f3a0d0-ef59-4998-bf50-94a15380f528)
+Temporary Arrow Tower[临时箭塔]
+
+![0839daca51d179ab38622e00254a912f](https://github.com/user-attachments/assets/30a641b6-0c9c-4cd5-a316-a78af47dd195)
+Multiple Arrow Towers[多重箭塔]
