@@ -106,3 +106,15 @@ Gold Wall[黄金墙][Used/已使用]
 [green]=
 ![cyan lu](https://github.com/user-attachments/assets/877b8cca-d718-4302-ba14-e7f13052be23)
 [cyan]
+
+![purple lu](https://github.com/user-attachments/assets/6b222916-578d-4aa9-a83b-c0e1fa1fa219)
+[purple]+
+![green lu](https://github.com/user-attachments/assets/79e818d3-d632-49bb-9154-463411016630)
+[green]=
+![white lu](https://github.com/user-attachments/assets/ee54165f-01cb-4b12-a648-6ddd50643440)
+[white]
+
+![yellow lu](https://github.com/user-attachments/assets/41efbc21-b0b1-4c22-bdf9-1fa3624c132d)
+[yellow]+
+![blue lu](https://github.com/user-attachments/assets/73e75c8c-2d05-4906-9da0-636d53b41660)
+[blue]=
