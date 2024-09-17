@@ -167,3 +167,42 @@ mineral[block]
 Produced in
 
 I haven't figured it out yet.///awa///
+
+# 
+
+> ### Battery [电池]
+
+![battery](https://github.com/user-attachments/assets/13a51c84-141c-4366-9cf8-71903d843753)
+**Battery**
+
+Discarded manuscripts:no
+
+description : A magical crystal that contains mystical energy.
+
+details : I haven't figured it out yet.///awa///
+
+# 
+
+Explosiveness : 120 %
+
+Flammability : 40 %
+
+Radioactivity : 0 %
+
+Charge : 300 %
+
+Internal Name : `battery`
+
+Color : `100000`
+
+Naturally Occurring : No
+
+Hardness : 0
+
+# 
+
+Produced in
+
+I haven't figured it out yet.///awa///
+
+# 
