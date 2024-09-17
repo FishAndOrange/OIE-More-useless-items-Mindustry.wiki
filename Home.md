@@ -2,6 +2,8 @@ Welcome to the [OIE-More-useless-items]-Mindustry wiki!
 
 Here's an introduction to the items in the mod
 
+You can feel free to use all of the following materials.
+
 I'm Chinese and my English is a little bad//qwq//
 
 ***
