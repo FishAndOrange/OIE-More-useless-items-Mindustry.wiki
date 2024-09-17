@@ -2,7 +2,7 @@
 
 Resources are an important part of Mindustry.
 
-> ### Gold
+> ### Gold [黄金]
 
 ![gold](https://github.com/user-attachments/assets/9073be45-9eb8-40b9-bb5f-f82cd877e41a)
 **Gold**
@@ -47,7 +47,7 @@ I haven't figured it out yet.///awa///
 
 # 
 
-> ### Zinc
+> ### Zinc [锌]
 
 ![zinc](https://github.com/user-attachments/assets/6e3b3c9b-8f34-497b-a95e-9afa6d68f2e2)
 **Zinc**
@@ -90,7 +90,7 @@ I haven't figured it out yet.///awa///
 
 # 
 
-> ### Brass
+> ### Brass [黄铜]
 
 ![brass](https://github.com/user-attachments/assets/2967eefa-cc76-47af-b856-d050411557bc)
 **Brass**
