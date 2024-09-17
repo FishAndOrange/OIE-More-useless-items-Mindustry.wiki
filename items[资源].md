@@ -92,7 +92,7 @@ I haven't figured it out yet.///awa///
 
 > ### Brass
 
-![zinc](https://github.com/user-attachments/assets/6e3b3c9b-8f34-497b-a95e-9afa6d68f2e2)
+![brass](https://github.com/user-attachments/assets/2967eefa-cc76-47af-b856-d050411557bc)
 **Zinc**
 
 Discarded manuscripts:no
