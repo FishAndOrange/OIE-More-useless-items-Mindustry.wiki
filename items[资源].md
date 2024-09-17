@@ -1,12 +1,11 @@
-Resources are an important part of Mindustry.
-
 >### item
 
-* Gold
+Resources are an important part of Mindustry.
+
+> ### Gold
 
 ![gold](https://github.com/user-attachments/assets/9073be45-9eb8-40b9-bb5f-f82cd877e41a)
-
-Name:**Gold**
+**Gold**
 
 Discarded manuscripts:
 ![4cbaf5f642cb71669d6eea09ee25132d](https://github.com/user-attachments/assets/6436f840-79d7-4832-b8d4-c6b7251072c8)
@@ -16,28 +15,112 @@ description:A precious metal with a variety of unique characteristics.
 
 details:It is said that gold is valuable on earth, hehehe.
 
-* Zinc
+# 
 
-![zinc](https://github.com/user-attachments/assets/e243dbc0-15c0-40ee-98c7-e441652da544)
+Explosiveness : 0 %
 
-Name:**Zinc**
+Flammability : 0 %
 
-description:Zinc plays an important role in many heavy industries, with good calendering, wear resistance, corrosion resistance, castability, and good mechanical properties at room temperature, and can be made into alloys with excellent performance with a variety of metals.
+Radioactivity : 0 %
 
-details:It is said that there are many types of sphalerite ZnS, siderite ZnCO3, and mammothollite...... .
+Charge : 0 %
 
-* Brass
+Internal Name : `gold`
 
-![brass](https://github.com/user-attachments/assets/bb53b11a-a2f9-4e66-9181-9e3631655977)
+Color : `EEEE00`
 
-Name:**Brass**
+Naturally Occurring : Yes
 
-Discarded manuscripts:
-![copper alloy](https://github.com/user-attachments/assets/bb6ccdf3-edff-4188-a09a-b7694ac6ca16)
+Hardness : 2
 
-description:It has strong wear resistance, good plasticity, suitable for cold and hot pressurization processing, and is often used in the manufacture of valves, water pipes, connecting pipes and radiators of internal and external units of air conditioners.
+# 
 
-details:I haven't figured it out yet.///awa///
+mineral[block]
 
-> ### Gold
+![goldmd1](https://github.com/user-attachments/assets/34240728-4bb4-48ce-980a-4dd70eb585df)
+![goldmd2](https://github.com/user-attachments/assets/8e87b306-1ea4-4742-b983-41bf944fc931)
+![goldmd3](https://github.com/user-attachments/assets/9ecde9f2-6513-4968-b18b-161d5b8ae44a)
 
+Produced in
+
+I haven't figured it out yet.///awa///
+
+# 
+
+> ### Zinc
+
+![zinc](https://github.com/user-attachments/assets/6e3b3c9b-8f34-497b-a95e-9afa6d68f2e2)
+**Zinc**
+
+Discarded manuscripts:no
+
+description:A precious metal with a variety of unique characteristics.
+
+details:It is said that gold is valuable on earth, hehehe.
+
+# 
+
+Explosiveness : 0 %
+
+Flammability : 0 %
+
+Radioactivity : 0 %
+
+Charge : 0 %
+
+Internal Name : `zinc`
+
+Color : `53565c`
+
+Naturally Occurring : Yes
+
+Hardness : 1
+
+# 
+
+mineral[block]
+
+![zincmd1](https://github.com/user-attachments/assets/48b7fb62-5680-4a62-82c0-1f272871e8ef)
+![zincmd2](https://github.com/user-attachments/assets/f00e95f8-54c5-4169-af56-d9c24e70c163)
+![zincmd3](https://github.com/user-attachments/assets/d0454872-f89e-4df1-8277-e91a2c8540c0)
+
+Produced in
+
+I haven't figured it out yet.///awa///
+
+# 
+
+> ### Brass
+
+![zinc](https://github.com/user-attachments/assets/6e3b3c9b-8f34-497b-a95e-9afa6d68f2e2)
+**Zinc**
+
+Discarded manuscripts:no
+
+description:A precious metal with a variety of unique characteristics.
+
+details:It is said that gold is valuable on earth, hehehe.
+
+# 
+
+Explosiveness : 0 %
+
+Flammability : 0 %
+
+Radioactivity : 0 %
+
+Charge : 0 %
+
+Internal Name : `brass`
+
+Color : `FFC300FF`
+
+Naturally Occurring : No
+
+Hardness : 1
+
+# 
+
+Produced in
+
+I haven't figured it out yet.///awa///
