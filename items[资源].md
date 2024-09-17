@@ -38,3 +38,5 @@ Discarded manuscripts:
 description:It has strong wear resistance, good plasticity, suitable for cold and hot pressurization processing, and is often used in the manufacture of valves, water pipes, connecting pipes and radiators of internal and external units of air conditioners.
 
 details:I haven't figured it out yet.///awa///
+
+`details:I haven't figured it out yet.///awa///`
