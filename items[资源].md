@@ -205,4 +205,125 @@ Produced in
 
 I haven't figured it out yet.///awa///
 
+#
+
+> ### Pronuclear Crystal [原核晶]
+
+![pronuclear_crystal](https://github.com/user-attachments/assets/69590c06-1609-46d6-9829-4e4a7801b61f)
+**Pronuclear Crystal**
+
+Discarded manuscripts:no
+
+description : It can be used as ammunition.
+
+details : What's the blue aura around this thing? Ah, there's radiation? woc...... .
+
 # 
+
+Explosiveness : 0 %
+
+Flammability : 0 %
+
+Radioactivity : 230 %
+
+Charge : 0 %
+
+Internal Name : `pronuclear_crystal`
+
+Color : `EEC591`
+
+Naturally Occurring : No
+
+Hardness : 0
+
+# 
+
+Produced in
+
+I haven't figured it out yet.///awa///
+
+#
+
+> ### Azbantium [阿兹班铁]
+
+![azbantium](https://github.com/user-attachments/assets/a4594b7a-37c1-4e9c-9f6d-88486437dc75)
+**Azbantium**
+
+Discarded manuscripts:no
+
+description : Similar to diamond, but 400 times harder than diamond.
+
+details : I haven't figured it out yet.///awa///
+
+# 
+
+Explosiveness : 0 %
+
+Flammability : 0 %
+
+Radioactivity : 0 %
+
+Charge : 0 %
+
+Internal Name : `azbantium`
+
+Color : `FFEECDFF`
+
+Naturally Occurring : Yes
+
+Hardness : 6
+
+# 
+
+mineral[block]
+
+I haven't figured it out yet.///awa///
+
+Produced in
+
+I haven't figured it out yet.///awa///
+
+#
+
+> ### Uranium [铀]
+
+![uranium](https://github.com/user-attachments/assets/6443023e-2516-4817-853d-df7c2536feeb)
+**Uranium**
+
+Discarded manuscripts:
+![Leaf green ingot](https://github.com/user-attachments/assets/992afd2c-cddd-4c8e-81e6-d9564e6da805)
+![7b2e83c375f43b2cf5691b87190f3ef7](https://github.com/user-attachments/assets/120745f5-4f36-49ec-b79f-16b5eb3cc438)
+
+description : A mineral with strong radiation properties.
+
+details : The last person who touched the pronuclear crystal has been sent to the hospital.
+
+# 
+
+Explosiveness : 0 %
+
+Flammability : 0 %
+
+Radioactivity : 500 %
+
+Charge : 0 %
+
+Internal Name : `uranium`
+
+Color : `8FDE5DFF`
+
+Naturally Occurring : Yes
+
+Hardness : 4
+
+# 
+
+mineral[block]
+
+I haven't figured it out yet.///awa///
+
+Produced in
+
+I haven't figured it out yet.///awa///
+
+#
