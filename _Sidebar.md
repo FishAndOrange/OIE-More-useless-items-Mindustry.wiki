@@ -1,0 +1,13 @@
+* Gold
+
+![gold](https://github.com/user-attachments/assets/9073be45-9eb8-40b9-bb5f-f82cd877e41a)
+
+Name:**Gold**
+
+Discarded manuscripts:
+![4cbaf5f642cb71669d6eea09ee25132d](https://github.com/user-attachments/assets/6436f840-79d7-4832-b8d4-c6b7251072c8)
+![god gold](https://github.com/user-attachments/assets/641c3014-5c50-48c9-99b2-71a0175d58b3)
+
+description:A precious metal with a variety of unique characteristics.
+
+details:It is said that gold is valuable on earth, hehehe.
