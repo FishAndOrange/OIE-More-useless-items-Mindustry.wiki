@@ -54,9 +54,9 @@ I haven't figured it out yet.///awa///
 
 Discarded manuscripts:no
 
-description : A precious metal with a variety of unique characteristics.
+description : Zinc plays an important role in many heavy industries, with good calendering, wear resistance, corrosion resistance, castability, and good mechanical properties at room temperature, and can be made into alloys with excellent performance with a variety of metals.
 
-details : It is said that gold is valuable on earth, hehehe.
+details : It is said that there are many types of sphalerite ZnS, siderite ZnCO3, and mammothollite...... .
 
 # 
 
@@ -97,9 +97,9 @@ I haven't figured it out yet.///awa///
 
 Discarded manuscripts:no
 
-description : A precious metal with a variety of unique characteristics.
+description : It has strong wear resistance, good plasticity, suitable for cold and hot pressurization processing, and is often used in the manufacture of valves, water pipes, connecting pipes and radiators of internal and external units of air conditioners.
 
-details : It is said that gold is valuable on earth, hehehe.
+details : I haven't figured it out yet.///awa///
 
 # 
 
@@ -120,6 +120,49 @@ Naturally Occurring : No
 Hardness : 1
 
 # 
+
+Produced in
+
+I haven't figured it out yet.///awa///
+
+# 
+
+> ### Blue Crystal [蓝水晶]
+
+![blue_crystal](https://github.com/user-attachments/assets/7a562304-1228-4963-b918-2de73073705e)
+**Blue Crystal**
+
+Discarded manuscripts:no
+
+description : A magical crystal that contains mystical energy.
+
+details : I haven't figured it out yet.///awa///
+
+# 
+
+Explosiveness : 0 %
+
+Flammability : 0 %
+
+Radioactivity : 0 %
+
+Charge : 0 %
+
+Internal Name : `blue_crystal`
+
+Color : `8AF5FFFF`
+
+Naturally Occurring : Yes
+
+Hardness : 2
+
+# 
+
+mineral[block]
+
+![blue_crystalmd1](https://github.com/user-attachments/assets/14121eb8-f122-4648-9e7b-362291af1a62)
+![blue_crystalmd2](https://github.com/user-attachments/assets/c5f29d79-eabe-46ae-ac4f-24aa46acb4c2)
+![blue_crystalmd3](https://github.com/user-attachments/assets/b784df3a-f601-48e7-9a3e-067816f93fb8)
 
 Produced in
 
