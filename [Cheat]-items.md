@@ -21,10 +21,11 @@ Size : 1x1
 Build Cost : 
 ![image](https://github.com/user-attachments/assets/1fef38aa-60d1-4725-9893-5ef079409cb6)
 x1
-[Sepro]
+[Serpulo]
 /
 ![image](https://github.com/user-attachments/assets/bcff56df-c2f2-4ca3-bbd7-7848c5432c78)
 x1
 [Eiekir]
 
 # 
+
