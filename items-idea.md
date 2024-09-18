@@ -7,10 +7,12 @@ You can feel free to use all of the following materials.
 Some diagrams may not load at first, so please be patient.
 ***
 
-1. **Blue silicon['蓝钢工业']**
+1. **Blue silicon[蓝硅]**
 
 ![940582931aa9fbfdcd19a6c4808d0e21](https://github.com/user-attachments/assets/6c0ad4dc-66b7-4e2f-8339-ef6e6d1ed894)
 Blue silicon[蓝硅]
+
+(蓝钢工业?)
 
 # 
 
@@ -21,7 +23,7 @@ Aluminium[铝]
 
 # 
 
-3. **Electricity[电子元件（物理太难啦）]**
+3. **Electricity[电子元件]**
 
 ![electric resistance](https://github.com/user-attachments/assets/eeaefc22-6344-4aea-a0e0-409e93b25ba5)
 electric resistance[电阻]
@@ -35,23 +37,29 @@ electrolytic capacitor[电解电容]
 ![tantalum capacitor](https://github.com/user-attachments/assets/cc554555-6944-4811-badb-2d938ef833c9)
 tantalum capacitor[钽电容]
 
+（物理太难啦）
+
 # 
 
-4. **Cobalt[它有没有辐射?]**
+4. **Cobalt[钴]**
 
 ![cobalt](https://github.com/user-attachments/assets/7288c211-4f99-4063-8b15-0f5750653fd9)
 Cobalt[钴]
 
+(它有没有辐射?)
+
 # 
 
-5. **Copper Alloy[铜与金之力]**
+5. **Copper Alloy[铜合金]**
 
 ![copper alloy](https://github.com/user-attachments/assets/d1dda3e6-7ce3-45cd-a891-21fdbd2a303a)
 Copper Alloy[铜合金]
 
+(铜与金之力)
+
 # 
 
-6. **Blueprint[〜狂野飙车9⇒]**
+6. **Blueprint[汽车蓝图]**
 
 ![Blueprint D](https://github.com/user-attachments/assets/fabfd7b0-9b1e-47d1-ac80-5ceda3342532)
 ![Blueprint C](https://github.com/user-attachments/assets/4465b52b-1ea4-4ddd-bdbd-1afb1060f255)
@@ -60,18 +68,20 @@ Copper Alloy[铜合金]
 ![Blueprint S](https://github.com/user-attachments/assets/6d633b79-771c-4ea0-a20e-ecb8d579d360)
 ![Blueprint R](https://github.com/user-attachments/assets/4bc30134-04b2-4faa-a510-627ef47b3e13)
 
-D/C/B/A/S/R
+D/C/B/A/S/R (〜狂野飙车9⇒)
 
 # 
 
-7. **Emerald[原谅绿]**
+7. **Emerald[绿宝石]**
 
 ![emerald](https://github.com/user-attachments/assets/7d89d1c8-3293-4d69-be0c-bfea84fb70f4)
 Emerald[绿宝石]
 
+(原谅绿)
+
 #
 
-8. **Gem Wall[昂贵的墙]-1x1-**
+8. **Gem Wall[宝石墙]-1x1-**
 
 ![diamond wall](https://github.com/user-attachments/assets/69ee0fbe-bad1-4055-8b80-068787b8f27a)
 Diamond Wall[钻石墙]
@@ -82,16 +92,20 @@ Emerald Wall[绿宝石墙]
 ![gold-wall](https://github.com/user-attachments/assets/6c8eca3b-e781-4863-8747-e34deace04d2)
 Gold Wall[黄金墙][Used/已使用]
 
+(昂贵的墙……)
+
 # 
 
-9. **Mysterious Ingots[奇异的颜色]**
+9. **Mysterious Ingots[奇异锭]**
 
 ![mysterious ingots](https://github.com/user-attachments/assets/ba371b1d-48d3-47d2-bcdd-9d43bfa99373)
 Mysterious Ingots[奇异锭]
 
+(奇异的颜色)
+
 # 
 
-10. **Coloful[颜色大挑战]**
+10. **Coloful[颜色混合]**
 
 ![color mixer](https://github.com/user-attachments/assets/9a7924db-85d5-4c79-b0bb-8062df0bc9fa)
 -Color Mixer[颜色混合器][2x2]:
@@ -140,7 +154,7 @@ Mysterious Ingots[奇异锭]
 
 # 
 
-11. **Coin**
+11. **Coin[货币]**
 
 ![coin](https://github.com/user-attachments/assets/4e32dd6d-1a43-4901-a5ea-aa1bec533cac)
 Coin[硬币]
@@ -150,7 +164,7 @@ Diamond Coin[钻石硬币]
 
 # 
 
-12. **Leaf Green Ingot**
+12. **Leaf Green Ingot[叶绿锭]**
 
 ![Leaf green ingot](https://github.com/user-attachments/assets/8008b24c-c535-45b6-bcc9-3c8addb2f3e5)
 Leaf Green Ingot[叶绿锭]
