@@ -185,6 +185,18 @@ Violane[青辉石]
 ![f4bae8b05e00cc9d2ae3f949ba54e3d3](https://github.com/user-attachments/assets/b85cc988-fbc0-4325-b2d4-a2a75db5b251)
 Encryption master tape[加密母带]
 
+![image](https://github.com/user-attachments/assets/7d3cacea-2515-4a35-bc62-d14247a21267)
+[深层盐水]
+
+![image](https://github.com/user-attachments/assets/471915a7-298e-422b-8646-6df9669e0b68)
+[丝滑细沙]
+
+![image](https://github.com/user-attachments/assets/718809e8-30e0-4724-bdcd-23489b69d8c5)
+[原油]
+
+![image](https://github.com/user-attachments/assets/11ae5752-2355-4457-915d-22c47bf29b7b)
+[熔岩粉尘]
+
 #
 
 14. **Unknown Item[未知物品]**
